@@ -32,8 +32,8 @@ const c=$('c'),x=c.getContext('2d');let S=[],cur=null;
 function draw(){const r=c.getBoundingClientRect(),d=devicePixelRatio||1;if(!r.width)return;c.width=r.width*d;c.height=r.height*d;x.setTransform(d,0,0,d,0,0);ink(x);$('hint').hidden=$('clr').hidden=false;$('hint').hidden=S.length>0;$('clr').hidden=!S.length}
 function ink(g){g.lineWidth=2.6;g.lineCap=g.lineJoin='round';g.strokeStyle='#1d2a5b';for(const s of S){g.beginPath();g.moveTo(...s[0]);for(const p of s)g.lineTo(...p);g.stroke()}}
 const at=e=>{const r=c.getBoundingClientRect();return[Math.round(e.clientX-r.left),Math.round(e.clientY-r.top)]};
-c.onpointerdown=e=>{if(cur||e.button)return;e.preventDefault();document.activeElement.blur();try{c.setPointerCapture(e.pointerId)}catch{}cur=[at(e)];S.push(cur);c.classList.remove('bad');$('err').hidden=true;draw()};
-c.onpointermove=e=>{if(!cur)return;cur.push(at(e));draw()};c.onpointerup=c.onpointercancel=()=>{cur=null};$('clr').onclick=()=>{S=[];draw()};addEventListener('resize',draw);draw();
+c.onpointerdown=e=>{if(cur||e.button)return;e.preventDefault();document.activeElement.blur();try{c.setPointerCapture(e.pointerId)}catch{}cur=[at(e)];S.push(cur);c.classList.remove('bad');draw()};
+c.onpointermove=e=>{if(!cur)return;cur.push(at(e));draw()};c.onpointerup=c.onpointercancel=()=>{if(cur)$('err').hidden=true;cur=null};$('clr').onclick=()=>{S=[];draw()};addEventListener('resize',draw);draw();
 const len=()=>S.reduce((t,s)=>t+s.reduce((a,p,i)=>i?a+Math.hypot(p[0]-s[i-1][0],p[1]-s[i-1][1]):0,0),0);
 function png(){const P=S.flat(),X=P.map(p=>p[0]),Y=P.map(p=>p[1]),a=Math.min(...X)-8,b=Math.min(...Y)-8,w=Math.max(...X)+8-a,h=Math.max(...Y)+8-b,k=Math.min(2,440/w,160/h),o=document.createElement('canvas');o.width=Math.ceil(w*k);o.height=Math.ceil(h*k);const g=o.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,o.width,o.height);g.scale(k,k);g.translate(-a,-b);ink(g);return o.toDataURL('image/png')}
 const dg=s=>s.replace(/\D/g,''),idOk=s=>/^\d{9}$/.test(s)&&!/^0+$/.test(s)&&[...s].reduce((t,d,i)=>{const n=d*(i%2+1);return t+(n>9?n-9:n)},0)%10===0;
