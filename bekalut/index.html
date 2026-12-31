@@ -26,7 +26,7 @@ footer{text-align:center;color:#5b626a;font-size:15px;padding:0 16px 24px}@media
 </main><footer>© כל הזכויות שמורות לחן קלימיאן</footer><script>
 const API='https://script.google.com/macros/s/AKfycbzO_P8kS3HWljepDQOhL6kWJaPQ3oQ25A2ZrsvWbVlVDW57yfP6O5al9LayKXpMh1OJ7w/exec',KEY='hk-bekalut-1';
 const $=i=>document.getElementById(i),B=[['let','אותיות בקלות',99],['num','מספרים בקלות',69],['lang','מודעות פונולוגית ושפה בקלות',63]];
-function show(F){$('list').innerHTML=B.map(([k,n,p])=>`<div class="card b"><img src="${k}.jpg" alt="כריכת החוברת ${n}" width="104"><div><h2>${n}</h2><p>${p} עמודים</p><a href="${F[k].c}" aria-label="${n}, להורדה בצבע">להורדה בצבע</a><a class="w" href="${F[k].b}" aria-label="${n}, להורדה בשחור לבן">להורדה בשחור לבן</a></div></div>`).join('');$('sign').hidden=true;$('files').hidden=false;scrollTo(0,0)}
+function show(F){$('list').innerHTML=B.map(([k,n,p])=>`<div class="card b"><img src="${k}.jpg" alt="כריכת החוברת ${n}" width="104"><div><h2>${n}</h2><p>${p} עמודים</p><a href="${F[k].c}?dn=1" aria-label="${n}, להורדה בצבע">להורדה בצבע</a><a class="w" href="${F[k].b}?dn=1" aria-label="${n}, להורדה בשחור לבן">להורדה בשחור לבן</a></div></div>`).join('');$('sign').hidden=true;$('files').hidden=false;scrollTo(0,0)}
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s)show(s)}catch{}
 const c=$('c'),x=c.getContext('2d');let S=[],cur=null;
 function draw(){const r=c.getBoundingClientRect(),d=devicePixelRatio||1;if(!r.width)return;c.width=r.width*d;c.height=r.height*d;x.setTransform(d,0,0,d,0,0);ink(x);$('hint').hidden=$('clr').hidden=false;$('hint').hidden=S.length>0;$('clr').hidden=!S.length}
