@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>החוברות להדפסה | חן קלימיאן</title><meta property="og:title" content="החוברות להדפסה"><meta property="og:description" content="אותיות בקלות, מספרים בקלות, מודעות פונולוגית ושפה בקלות"><link rel="stylesheet" href="fonts/fonts.css"><style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;font:400 17px/1.5 Rubik,sans-serif;color:#2b3138;background:linear-gradient(180deg,#FDE1EA 0,#FFF6F9 340px,#F3FAF7 100%) no-repeat #F3FAF7;min-height:100vh}
+main{max-width:660px;margin:auto;padding:28px 16px 32px}#files{max-width:none}h1{font-weight:800;font-size:34px;line-height:1.2;margin:0;text-align:center}.sub{text-align:center;margin:8px auto 18px;color:#B8236B;font-weight:500}
+.card{background:#fff;border-radius:22px;box-shadow:0 6px 24px #d1417514;padding:20px}
+.f{margin-bottom:14px}.f>label,.f>.lb{display:block;font-weight:500;margin-bottom:4px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input:not([type=checkbox]){font:500 17px Rubik,sans-serif;width:100%;color:inherit;border:1.5px solid #FBC5D6;border-radius:14px;padding:12px 14px;background:#fff}input[type=tel],input[inputmode=numeric]{direction:ltr;text-align:right}input:focus-visible,canvas:focus-visible{outline:3px solid #FDE1EA;border-color:#EF406E}
+.agree{display:flex;gap:12px;align-items:flex-start;background:#FFF0F5;border-radius:16px;padding:14px;font-weight:500;cursor:pointer;margin-bottom:14px}.agree input{flex:none;width:26px;height:26px;margin:0;accent-color:#D14175}
+.lb{display:flex!important;justify-content:space-between;align-items:center}.clr{font:500 15px Rubik,sans-serif;border:0;border-radius:99px;background:#FDE1EA;color:#B8236B;padding:7px 14px;cursor:pointer}
+.pad{position:relative}canvas{display:block;width:100%;height:150px;border:1.5px dashed #EF406E;border-radius:16px;background:#fff;touch-action:none;cursor:crosshair}.pad span{position:absolute;inset:0;display:grid;place-items:center;color:#767c84;pointer-events:none}
+.go{display:block;margin:4px auto 0;font:600 18px Rubik,sans-serif;border:0;border-radius:99px;background:#D14175;color:#fff;padding:14px 30px;cursor:pointer}.go:disabled{opacity:.6}button:focus-visible,a:focus-visible{outline:3px solid #EF406E;outline-offset:2px}
+.err{text-align:center;font-weight:600;color:#B8236B;margin:0 0 12px}.bad{border-color:#D14175!important;background:#FFF6F9!important}.small{font-size:15px;color:#5b626a;text-align:center;margin:12px 0 0}.small a{color:#B8236B}
+.b{display:flex;gap:16px;align-items:center;margin-bottom:14px;padding:16px}.b img{width:104px;border-radius:10px;border:1px solid #FBE6ED;flex:none}.b div{flex:1;min-width:0}.b h2{font-weight:600;font-size:20px;line-height:1.25;margin:0}.b p{margin:2px 0 10px;color:#5b626a}
+.b a{display:block;text-align:center;font-weight:600;text-decoration:none;border-radius:99px;padding:10px 14px;margin-top:8px;background:#D14175;color:#fff}.b a.w{background:#fff;color:#2b3138;box-shadow:inset 0 0 0 1.5px #2b3138}
+.note{background:#DDF3EA;border-radius:16px;padding:12px 16px;text-align:center;font-weight:500;margin:0 0 14px}
+footer{text-align:center;color:#5b626a;font-size:15px;padding:0 16px 24px}@media(max-width:480px){h1{font-size:29px}.card{padding:16px}}@media(max-width:350px){.two{grid-template-columns:1fr;gap:0}}
+</style></head><body><main>
+<section id="sign"><h1>החוברות להדפסה</h1><p class="sub">אותיות בקלות, מספרים בקלות, מודעות פונולוגית ושפה בקלות.<br>מלאי את הפרטים וחתמי, והחוברות ייפתחו להורדה.</p>
+<form id="f" class="card" novalidate>
+<div class="f"><label for="name">שם מלא</label><input id="name" autocomplete="name" maxlength="80"></div>
+<div class="two"><div class="f"><label for="phone">טלפון</label><input id="phone" type="tel" autocomplete="tel" maxlength="16"></div><div class="f"><label for="idn">תעודת זהות</label><input id="idn" inputmode="numeric" autocomplete="off" maxlength="11"></div></div>
+<label class="agree"><input type="checkbox" id="ok"><span>אני מתחייבת שלא לשתף, להפיץ או להעביר את הקבצים לאף אחד, בכל דרך שהיא. הקבצים ישמשו אותי להדפסה בלבד, ולשימושי בלבד.</span></label>
+<div class="f"><div class="lb"><span>חתימה</span><button type="button" class="clr" id="clr" hidden>ניקוי החתימה</button></div><div class="pad"><canvas id="c" role="img" aria-label="אזור לחתימה באצבע או בעכבר"></canvas><span id="hint">חתמי כאן באצבע</span></div></div>
+<p class="err" id="err" role="alert" hidden></p><button class="go" id="go">אישור ומעבר להורדה</button>
+<p class="small">הפרטים והחתימה נשמרים אצל חן קלימיאן לתיעוד ההתחייבות. <a href="https://www.talkwithkids.co.il/privacy-policy" target="_blank" rel="noopener">מדיניות הפרטיות</a></p></form></section>
+<section id="files" hidden><h1>החוברות שלך מוכנות</h1><p class="sub">בחרי בכל חוברת אם להוריד אותה בצבע או בשחור לבן.</p><div id="list"></div><p class="note">הקבצים גדולים, וההורדה יכולה להימשך כדקה. להדפסה נוחה מומלץ להוריד במחשב.</p></section>
+</main><footer>© כל הזכויות שמורות לחן קלימיאן</footer><script>
+const API='https://script.google.com/macros/s/AKfycbzO_P8kS3HWljepDQOhL6kWJaPQ3oQ25A2ZrsvWbVlVDW57yfP6O5al9LayKXpMh1OJ7w/exec',KEY='hk-bekalut-1';
+const $=i=>document.getElementById(i),B=[['let','אותיות בקלות',99],['num','מספרים בקלות',69],['lang','מודעות פונולוגית ושפה בקלות',63]];
+function show(F){$('list').innerHTML=B.map(([k,n,p])=>`<div class="card b"><img src="${k}.jpg" alt="כריכת החוברת ${n}" width="104"><div><h2>${n}</h2><p>${p} עמודים</p><a href="${F[k].c}" target="_blank" rel="noopener" aria-label="${n}, להורדה בצבע">להורדה בצבע</a><a class="w" href="${F[k].b}" target="_blank" rel="noopener" aria-label="${n}, להורדה בשחור לבן">להורדה בשחור לבן</a></div></div>`).join('');$('sign').hidden=true;$('files').hidden=false;scrollTo(0,0)}
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s)show(s)}catch{}
+const c=$('c'),x=c.getContext('2d');let S=[],cur=null;
+function draw(){const r=c.getBoundingClientRect(),d=devicePixelRatio||1;if(!r.width)return;c.width=r.width*d;c.height=r.height*d;x.setTransform(d,0,0,d,0,0);ink(x);$('hint').hidden=$('clr').hidden=false;$('hint').hidden=S.length>0;$('clr').hidden=!S.length}
+function ink(g){g.lineWidth=2.6;g.lineCap=g.lineJoin='round';g.strokeStyle='#1d2a5b';for(const s of S){g.beginPath();g.moveTo(...s[0]);for(const p of s)g.lineTo(...p);g.stroke()}}
+const at=e=>{const r=c.getBoundingClientRect();return[Math.round(e.clientX-r.left),Math.round(e.clientY-r.top)]};
+c.onpointerdown=e=>{if(cur||e.button)return;e.preventDefault();document.activeElement.blur();try{c.setPointerCapture(e.pointerId)}catch{}cur=[at(e)];S.push(cur);c.classList.remove('bad');draw()};
+c.onpointermove=e=>{if(!cur)return;cur.push(at(e));draw()};c.onpointerup=c.onpointercancel=()=>{cur=null};$('clr').onclick=()=>{S=[];draw()};addEventListener('resize',draw);draw();
+const len=()=>S.reduce((t,s)=>t+s.reduce((a,p,i)=>i?a+Math.hypot(p[0]-s[i-1][0],p[1]-s[i-1][1]):0,0),0);
+function png(){const P=S.flat(),X=P.map(p=>p[0]),Y=P.map(p=>p[1]),a=Math.min(...X)-8,b=Math.min(...Y)-8,w=Math.max(...X)+8-a,h=Math.max(...Y)+8-b,k=Math.min(2,440/w,160/h),o=document.createElement('canvas');o.width=Math.ceil(w*k);o.height=Math.ceil(h*k);const g=o.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,o.width,o.height);g.scale(k,k);g.translate(-a,-b);ink(g);return o.toDataURL('image/png')}
+const dg=s=>s.replace(/\D/g,''),idOk=s=>/^\d{9}$/.test(s)&&!/^0+$/.test(s)&&[...s].reduce((t,d,i)=>{const n=d*(i%2+1);return t+(n>9?n-9:n)},0)%10===0;
+const MSG={name:['name','מלאי שם פרטי ושם משפחה.'],phone:['phone','מספר הטלפון לא נראה תקין. בדקי אותו.'],id:['idn','מספר תעודת הזהות לא תקין. בדקי שהקלדת 9 ספרות, כולל ספרת הביקורת.'],agree:['ok','סמני שאת מתחייבת לא לשתף את הקבצים.'],sig:['c','חתמי במסגרת החתימה.']};
+function fail(k){const m=MSG[k];$('err').textContent=m?m[1]:'השמירה לא הצליחה. בדקי את החיבור לאינטרנט ונסי שוב.';$('err').hidden=false;if(m){const e=$(m[0]);e.classList.add('bad');k==='sig'?e.scrollIntoView({block:'center'}):e.focus()}}
+$('f').oninput=e=>{e.target.classList.remove('bad');$('err').hidden=true};
+$('f').onsubmit=async e=>{e.preventDefault();$('err').hidden=true;const name=$('name').value.replace(/\s+/g,' ').trim(),phone=dg($('phone').value).replace(/^972/,'0');let id=dg($('idn').value);if(id.length===8)id='0'+id;
+if(name.split(' ').length<2)return fail('name');if(!/^0\d{8,9}$/.test(phone))return fail('phone');if(!idOk(id))return fail('id');if(!$('ok').checked)return fail('agree');if(len()<60)return fail('sig');
+const g=$('go');g.disabled=true;g.textContent='שומרת את החתימה...';
+try{const j=await(await fetch(API,{method:'POST',credentials:'omit',body:JSON.stringify({v:2,name,phone,id,agree:true,sig:png()})})).json();if(!j.ok)return fail(j.error);try{localStorage.setItem(KEY,JSON.stringify(j.files))}catch{}show(j.files)}catch{fail()}finally{g.disabled=false;g.textContent='אישור ומעבר להורדה'}};
+</script></body></html>
